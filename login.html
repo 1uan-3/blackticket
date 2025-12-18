@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trang Đăng nhập - BuyTix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="login-body">
+  <div class="layout">
+    <header class="topbar border-bottom border-white-10">
+      <div class="container d-flex align-items-center justify-content-between gap-3 flex-wrap">
+        <a class="brand-link text-white" href="index.html">
+          <img class="brand-logo" src="images/Black_and_White_Solid_Icon_Logo__2_-removebg-preview.png" alt="BuyTix logo" />
+          <h2 class="brand-name mb-0">BuyTix</h2>
+        </a>
+
+        <div class="flex-grow-1 d-none d-md-flex justify-content-center">
+          <div class="search-wrapper w-100" style="max-width: 520px">
+            <div class="input-group">
+              <span class="input-group-text bg-transparent border-0 text-white-50 ps-3"><i class="bi bi-search"></i></span>
+              <input type="text" class="form-control search-input border-0" placeholder="Tìm kiếm sự kiện..." />
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center justify-content-end gap-3">
+          <nav class="d-none d-lg-flex align-items-center gap-3">
+            <a class="nav-link-custom" href="cart.html">Vé của tôi</a>
+            <a class="nav-link-custom" href="user.html">Tài khoản của tôi</a>
+            <a class="nav-link-custom" href="#">Đăng xuất</a>
+          </nav>
+          <a class="btn btn-login" href="login.html">Đăng nhập</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container py-5">
+      <div class="d-flex align-items-center justify-content-center">
+        <div class="login-card my-4">
+          <div class="text-center mb-4">
+            <h1 class="h3 fw-black text-white">Đăng nhập</h1>
+            <p class="muted mb-0">Chào mừng trở lại! Vui lòng nhập thông tin của bạn.</p>
+          </div>
+
+          <form class="gap-3 d-grid" action="index.html" method="get">
+            <div class="mb-2">
+              <label class="form-label text-white small fw-semibold" for="email">Email hoặc tên người dùng</label>
+              <input id="email" type="text" class="form-control" placeholder="Nhập email hoặc tên người dùng của bạn" />
+            </div>
+
+            <div class="mb-2">
+              <div class="d-flex justify-content-between align-items-baseline">
+                <label class="form-label text-white small fw-semibold mb-1" for="password">Mật khẩu</label>
+                <a class="text-decoration-none small" style="color: rgba(127, 19, 236, 0.85);" href="#">Quên mật khẩu?</a>
+              </div>
+              <div class="input-group">
+                <input id="password" type="password" class="form-control" placeholder="Nhập mật khẩu của bạn" />
+                <button class="btn btn-outline-secondary border-0 password-toggle" type="button" id="togglePassword" aria-label="Hiện/ẩn mật khẩu">
+                  <i class="bi bi-eye-slash"></i>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Đăng nhập</button>
+          </form>
+
+          <div class="my-4">
+            <div class="divider text-center">Hoặc tiếp tục với</div>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-12 col-sm-6">
+              <button class="btn btn-social w-100 d-flex align-items-center justify-content-center gap-2 h-100" type="button">
+                <svg class="me-1" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <g clip-path="url(#clip0)">
+                    <path d="M22.571 12.273c0-.818-.072-1.636-.214-2.454H12v4.636h6.129c-.272 1.637-1.2 3-2.558 3.909v2.818h3.929c2.072-1.955 3.071-5.182 3.071-8.909Z" fill="#4285F4"/>
+                    <path d="M12 23.182c3.214 0 5.914-1.091 7.5-2.727l-3.929-2.818c-1.071.727-2.357 1.182-3.571 1.182-2.572 0-4.786-1.682-5.643-3.909H2.286v2.909C4.071 21.09 7.714 23.182 12 23.182Z" fill="#34A853"/>
+                    <path d="M6.357 14.227c-.214-.637-.357-1.318-.357-2 0-.682.143-1.364.357-2.001V7.318H2.286C1.5 8.864 1.071 10.5 1.071 12.227c0 1.727.429 3.364 1.215 4.909l4.071-2.909Z" fill="#FBBC05"/>
+                    <path d="M12 5.636c1.571 0 2.914.546 3.986 1.727l3.6-3.591C17.5 1.591 14.786.818 12 .818 7.714.818 4.071 2.91 2.286 6.182l4.071 2.909C7.214 6.864 9.429 5.636 12 5.636Z" fill="#EA4335"/>
+                  </g>
+                  <defs>
+                    <clipPath id="clip0">
+                      <rect width="21.514" height="22.364" fill="white" transform="translate(1.071 0.818)"/>
+                    </clipPath>
+                  </defs>
+                </svg>
+                <span>Google</span>
+              </button>
+            </div>
+            <div class="col-12 col-sm-6">
+              <button class="btn btn-social w-100 d-flex align-items-center justify-content-center gap-2 h-100" type="button">
+                <i class="bi bi-facebook fs-5" style="color: #1877f2;"></i>
+                <span>Facebook</span>
+              </button>
+            </div>
+          </div>
+
+          <p class="text-center mt-4 mb-0 muted">
+            Chưa có tài khoản?
+            <a class="fw-bold text-decoration-none" style="color: var(--accent);" href="register.html">Đăng ký ngay</a>
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer border-top border-white-10">
+      <div class="container py-4">
+        <div class="row g-4">
+          <div class="col-12 col-md-4 d-flex flex-column gap-3">
+            <a class="brand-link text-white" href="index.html">
+              <img class="brand-logo" src="images/Black_and_White_Solid_Icon_Logo__2_-removebg-preview.png" alt="BuyTix logo" />
+              <h2 class="brand-name mb-0">BuyTix</h2>
+            </a>
+            <p class="mb-0 text-white small">
+              © 2024 BuyTix. All rights reserved.
+            </p>
+          </div>
+          <div class="col-12 col-md-4 d-flex flex-column gap-2 text-white small">
+            <p class="fw-semibold text-white mb-1">Liên hệ</p>
+            <p class="mb-0">Email: support@BuyTix.vn</p>
+            <p class="mb-0">
+              Địa chỉ: 123 Đường ABC, Phường XYZ, Quận 1, TPHCM
+            </p>
+          </div>
+          <div class="col-12 col-md-4 d-flex flex-column gap-2">
+            <p class="fw-semibold text-white mb-1">Theo dõi chúng tôi</p>
+            <div class="d-flex align-items-center gap-3">
+              <a class="social-link" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a class="social-link" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a class="social-link" href="#" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const togglePasswordBtn = document.getElementById("togglePassword");
+    const passwordInput = document.getElementById("password");
+
+    togglePasswordBtn?.addEventListener("click", () => {
+      const isHidden = passwordInput.type === "password";
+      passwordInput.type = isHidden ? "text" : "password";
+      togglePasswordBtn.innerHTML = isHidden ? '<i class="bi bi-eye"></i>' : '<i class="bi bi-eye-slash"></i>';
+      passwordInput.focus();
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+

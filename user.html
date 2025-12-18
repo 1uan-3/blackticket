@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tài khoản của tôi - BuyTix</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="app-body">
+    <div class="layout">
+      <header class="topbar border-bottom border-white-10">
+        <div
+          class="container d-flex align-items-center justify-content-between gap-3 flex-wrap"
+        >
+          <a class="brand-link text-white" href="index.html">
+            <img
+              class="brand-logo"
+              src="images/Black_and_White_Solid_Icon_Logo__2_-removebg-preview.png"
+              alt="BuyTix logo"
+            />
+            <h2 class="brand-name mb-0">BuyTix</h2>
+          </a>
+
+          <div class="flex-grow-1 d-none d-md-flex justify-content-center">
+            <div class="search-wrapper w-100" style="max-width: 520px">
+              <div class="input-group">
+                <span
+                  class="input-group-text bg-transparent border-0 text-white-50 ps-3"
+                  ><i class="bi bi-search"></i
+                ></span>
+                <input
+                  type="text"
+                  class="form-control search-input border-0"
+                  placeholder="Tìm kiếm sự kiện..."
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center justify-content-end gap-3">
+            <nav class="d-none d-lg-flex align-items-center gap-3">
+              <a class="nav-link-custom" href="cart.html">Vé của tôi</a>
+              <a class="nav-link-custom" href="user.html">Tài khoản của tôi</a>
+              <a class="nav-link-custom" href="#">Đăng xuất</a>
+            </nav>
+            <a class="btn btn-login" href="login.html">Đăng nhập</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="container main-content py-4 account-page">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4">
+          <div>
+            <p class="text-muted small mb-1">Quản lý thông tin và bảo mật tài khoản</p>
+            <h1 class="h3 fw-bold mb-0">Tài khoản của tôi</h1>
+          </div>
+          <a class="btn btn-outline-light btn-sm d-flex align-items-center gap-2" href="index.html">
+            <i class="bi bi-arrow-left"></i>
+            Trở về trang chủ
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-lg-4">
+            <div class="account-sidebar p-4 h-100 d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-3">
+                <div
+                  class="profile-avatar-xl"
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAM7GGi6EW9LWm7_I5brXDaWk6nTzW5qgVJuKRbOKKVZihlLi7zm8Zu0oSjT6heauFDVlKgowU-opw74Aml8bAKiugCTK7n24p68iUdRYld2pcGtqcjXxjSOcteLChXDb9pvhkvdYaAgYuF15v5CTbpZfFX5gxj-wrf0BM0Vd7wkeTBuKC1BBi-crguy3zF250VbXS9NsUdqWGd4gQ0f6JtiBHWE35LQ4m-g4mcy7Tr02r0RZYh2elLP6XULWScJn0KQB1GytIG_DQg');"
+                  aria-label="Ảnh đại diện người dùng"
+                ></div>
+                <div class="flex-grow-1">
+                  <p class="text-white fw-semibold mb-1">John Doe</p>
+                  <p class="text-muted small mb-2">john.doe@example.com</p>
+                  <span class="badge rounded-pill bg-accent-subtle text-white fw-semibold">
+                    Thành viên Premium
+                  </span>
+                </div>
+              </div>
+
+              <div class="account-nav">
+                <a class="account-link active" href="user.html">
+                  <i class="bi bi-person-fill"></i>
+                  Hồ sơ của tôi
+                </a>
+                <a class="account-link" href="#">
+                  <i class="bi bi-shield-lock"></i>
+                  Đổi mật khẩu
+                </a>
+                <a class="account-link" href="cart.html">
+                  <i class="bi bi-ticket-perforated"></i>
+                  Vé của tôi
+                </a>
+                <a class="account-link" href="#">
+                  <i class="bi bi-gear"></i>
+                  Cài đặt
+                </a>
+              </div>
+
+              <button class="btn btn-outline-light w-100 d-flex align-items-center justify-content-center gap-2">
+                <i class="bi bi-box-arrow-right"></i> Đăng xuất
+              </button>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-8 d-flex flex-column gap-3">
+            <div class="account-card p-4">
+              <div class="d-flex align-items-start justify-content-between gap-2 flex-wrap mb-3">
+                <div>
+                  <h5 class="text-white mb-1 fw-bold">Thông tin cá nhân</h5>
+                  <p class="text-muted small mb-0">Cập nhật thông tin hiển thị trên vé và hóa đơn.</p>
+                </div>
+                <button class="btn btn-outline-light btn-sm">
+                  <i class="bi bi-camera"></i> Thay đổi ảnh
+                </button>
+              </div>
+
+              <form class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label text-muted small">Họ và tên</label>
+                  <input type="text" class="form-control" value="John Doe" />
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label text-muted small">Số điện thoại</label>
+                  <input type="tel" class="form-control" value="+84 123 456 789" />
+                </div>
+                <div class="col-12">
+                  <label class="form-label text-muted small">Email</label>
+                  <input type="email" class="form-control" value="john.doe@example.com" />
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label text-muted small">Thành phố</label>
+                  <select class="form-select">
+                    <option>Hồ Chí Minh</option>
+                    <option>Hà Nội</option>
+                    <option>Đà Nẵng</option>
+                    <option>Khác</option>
+                  </select>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label text-muted small">Ngày sinh</label>
+                  <input type="date" class="form-control" value="1995-06-12" />
+                </div>
+                <div class="col-12">
+                  <label class="form-label text-muted small mb-2">Sở thích</label>
+                  <div class="d-flex flex-wrap gap-2">
+                    <span class="pill">Âm nhạc</span>
+                    <span class="pill">Hội họa</span>
+                    <span class="pill">Công nghệ</span>
+                    <span class="pill">Thể thao</span>
+                  </div>
+                </div>
+                <div class="col-12 d-flex justify-content-end gap-2 pt-2">
+                  <button type="button" class="btn btn-outline-light">Hủy</button>
+                  <button type="submit" class="btn btn-accent fw-bold">Lưu thay đổi</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="account-card p-4">
+              <div class="d-flex align-items-start justify-content-between gap-2 flex-wrap mb-3">
+                <div>
+                  <h5 class="text-white mb-1 fw-bold">Bảo mật</h5>
+                  <p class="text-muted small mb-0">
+                    Đổi mật khẩu và kiểm tra cài đặt đăng nhập an toàn.
+                  </p>
+                </div>
+              </div>
+
+              <form class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label text-muted small">Mật khẩu hiện tại</label>
+                  <input type="password" class="form-control" placeholder="••••••••" />
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label text-muted small">Mật khẩu mới</label>
+                  <input type="password" class="form-control" placeholder="Mật khẩu mới" />
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label text-muted small">Xác nhận mật khẩu</label>
+                  <input type="password" class="form-control" placeholder="Nhập lại mật khẩu" />
+                </div>
+                <div class="col-12 d-flex justify-content-end gap-2 pt-2">
+                  <button type="button" class="btn btn-outline-light">Hủy</button>
+                  <button type="submit" class="btn btn-accent fw-bold">Cập nhật mật khẩu</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="footer border-top border-white-10">
+        <div class="container py-4">
+          <div class="row g-4">
+            <div class="col-12 col-md-4 d-flex flex-column gap-3">
+              <a class="brand-link text-white" href="index.html">
+                <img
+                  class="brand-logo"
+                  src="images/Black_and_White_Solid_Icon_Logo__2_-removebg-preview.png"
+                  alt="BuyTix logo"
+                />
+                <h2 class="brand-name mb-0">BuyTix</h2>
+              </a>
+              <p class="mb-0 text-white small">© 2024 BuyTix. All rights reserved.</p>
+            </div>
+            <div class="col-12 col-md-4 d-flex flex-column gap-2 text-white small">
+              <p class="fw-semibold text-white mb-1">Liên hệ</p>
+              <p class="mb-0">Email: support@BuyTix.vn</p>
+              <p class="mb-0">Địa chỉ: 123 Đường ABC, Phường XYZ, Quận 1, TPHCM</p>
+            </div>
+            <div class="col-12 col-md-4 d-flex flex-column gap-2">
+              <p class="fw-semibold text-white mb-1">Theo dõi chúng tôi</p>
+              <div class="d-flex align-items-center gap-3">
+                <a class="social-link" href="#" aria-label="Facebook"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+                <a class="social-link" href="#" aria-label="Instagram"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+                <a class="social-link" href="#" aria-label="Twitter/X"
+                  ><i class="fa-brands fa-x-twitter"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
+
+
+

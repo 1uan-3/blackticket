@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang chủ BuyTix</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="app-body">
+    <div class="layout">
+      <header class="topbar border-bottom border-white-10">
+        <div
+          class="container d-flex align-items-center justify-content-between gap-3 flex-wrap"
+        >
+          <a class="brand-link text-white" href="index.html">
+            <img
+              class="brand-logo"
+              src="images/Black_and_White_Solid_Icon_Logo__2_-removebg-preview.png"
+              alt="BuyTix logo"
+            />
+            <h2 class="brand-name mb-0">BuyTix</h2>
+          </a>
+
+          <div class="flex-grow-1 d-none d-md-flex justify-content-center">
+            <div class="search-wrapper w-100" style="max-width: 520px">
+              <div class="input-group">
+                <span
+                  class="input-group-text bg-transparent border-0 text-white-50 ps-3"
+                  ><i class="bi bi-search"></i
+                ></span>
+                <input
+                  type="text"
+                  class="form-control search-input border-0"
+                  placeholder="Tìm kiếm sự kiện..."
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center justify-content-end gap-3">
+            <nav class="d-none d-lg-flex align-items-center gap-3">
+              <a class="nav-link-custom" href="cart.html">Vé của tôi</a>
+              <a class="nav-link-custom" href="user.html">Tài khoản của tôi</a>
+              <a class="nav-link-custom" href="#">Đăng xuất</a>
+            </nav>
+            <a
+              class="btn btn-outline-light d-none d-md-inline-flex"
+              href="admin.php"
+              >Admin</a
+            >
+            <a class="btn btn-login" href="login.html">Đăng nhập</a>
+          </div>
+        </div>
+      </header>
+
+      <main class="container main-content py-4">
+        <!-- Hero row -->
+        <section class="hero-section">
+          <div class="hero-track drag-scroll">
+            <div class="hero-card">
+              <div
+                class="hero-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAD2AFyc6dn8lsN984Qlyf_ES_SyrI6Rkl_2fv4NAv-CvqQx2wveMQTWOAN4N9aB3RxJnYNNIVlF785xej5q3L0fWEsNSICZmG4pyflxf14oMbjDUm3wt6AShv11HagIHV-8Lg_7c4-wE93ksOkLnwtr0O6kD7QMrVdgSz0OruZt3teiIxOzYVYq2Nnz0PoG9ARmsUfllxn9kciFKwGfyjE-1WbDRg4oIJ_rVb2n14NwOg97XZXFff9U8U0DNKAxMAU2HwDrm0f9oxD');
+                "
+              ></div>
+              <div class="hero-body">
+                <div>
+                  <p class="hero-title">Rave Nation - Summer Festival</p>
+                  <p class="hero-meta">
+                    24 Tháng 8, 2024 - Sân vận động Mỹ Đình
+                  </p>
+                </div>
+                <a class="btn btn-accent w-100" href="event-detail.html"
+                  >Xem chi tiết</a
+                >
+              </div>
+            </div>
+
+            <div class="hero-card">
+              <div
+                class="hero-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCXIEfH3HJva_1orJf25JY_oH9W0HBIGGHH_ZXKuhIReOkmTmEAayU_8Q2oyf8nTLpFhUecWXdyGNG4CA3L95oN07hEHxvkYJgkFwIXq163uA0B1ctotXnVaFMQhp2ESpcExQG0cF5r9zLFLKkhZTYX5_xqeG8tCIC8q1LM1cJhp7rkjVdbShsluAqud1L-dKtIZgwFU1OWGAcz7idQHQW0gVlMe8liD99vc1Oej-oIymJ1uxoPZaEtxY6gKuTl-Dj2bzkYRq1SYcUK');
+                "
+              ></div>
+              <div class="hero-body">
+                <div>
+                  <p class="hero-title">Đêm nhạc Trịnh Công Sơn</p>
+                  <p class="hero-meta">15 Tháng 9, 2024 - Nhà hát Lớn Hà Nội</p>
+                </div>
+                <a class="btn btn-accent w-100" href="event-detail.html"
+                  >Xem chi tiết</a
+                >
+              </div>
+            </div>
+
+            <div class="hero-card">
+              <div
+                class="hero-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBOD9ytpUIrDfMW916rWlvqYCXa0xn9NduqdcYktE9fxeeM47yXOZ4nounIYW5k8zPsX4y3CR2WycUSrHRthQjRYDJvra_Zm5SSETaCS3rcbINkJDoX7BCCpzMSMTqKtAzIFzGoJeXIDRhN0WsWP98mJIbftUb3uD6kaHpJEGZlkgUIuS5lDjcep4zyJVKz_tOvYEImfdfIksB9Bkr7syDa2UH4AGg4K9I0_mdGdkPH2bIdHMCoHrUgJPcGBJRw7NewnkMiTiZ5-C6W');
+                "
+              ></div>
+              <div class="hero-body">
+                <div>
+                  <p class="hero-title">V-League 2024 Final Match</p>
+                  <p class="hero-meta">
+                    30 Tháng 8, 2024 - Sân vận động Hàng Đẫy
+                  </p>
+                </div>
+                <a class="btn btn-accent w-100" href="event-detail.html"
+                  >Xem chi tiết</a
+                >
+              </div>
+            </div>
+
+            <div class="hero-card">
+              <div
+                class="hero-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDBMgaQJbptAxuqhhyg4qurmoSMwjwqgtFRMU6888U8NOZ4gY6vZre8jCiE4T1mCx5bOkoGUnA0QF5vpiniS0_MgwqvTL0Vb0Kaos1mxnUwcFNeNRxBjj5hlPp2PFLHIzu9pvxmbN3UuRr3a5W6k0ifIaUq5O6ej56IMyuNN59GMdA6-R6VdSLjTL0L23QrljtqSe5dYGyz3NKPMQnSq9Qr3jhWegromN0RtJ9buL5YtEHAusdWXGEtXO0qjSurvGWZBA4zMPTs8NKg');
+                "
+              ></div>
+              <div class="hero-body">
+                <div>
+                  <p class="hero-title">Vietnam Web Summit 2024</p>
+                  <p class="hero-meta">
+                    20 Tháng 10, 2024 - White Palace, TPHCM
+                  </p>
+                </div>
+                <a class="btn btn-accent w-100" href="event-detail.html"
+                  >Xem chi tiết</a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Featured -->
+        <section class="mt-5">
+          <h2 class="section-title">Sự kiện nổi bật</h2>
+          <div class="featured-track drag-scroll">
+            <a class="event-card event-card-link" href="event-detail.html">
+              <div
+                class="event-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCVWEg4Oro6YXNoq5s5hAHo2vhEm2iRqTm5xvTgBSRB1uxXx9vDww-BZnqMDbMms9YEs7hXc1Eqcuupr0ykMRyDPr5EWtsEbWk3ENdDJxIl_BSqx2QvHW9Qi_r8jepKyNnrMJ6VQzxe752-UOJb63SnSgEaIg5Hq_z8G69DQ-qDAOs09lxmhso80ADGve_P23fnNu243MRDmB0THRI3P4I-eQTlxlxBMAXtvJasIfZ_sLld3v-YoSq9eVeB02z5TrC2cVVqAtTRsMSE');
+                "
+              ></div>
+              <p class="event-title mt-2 mb-1">Mỹ Tâm - My Soul 1981</p>
+              <p class="event-meta">11/12/2024 - Hồ Tràm</p>
+              <p class="event-price">Từ 1.500.000đ</p>
+            </a>
+            <a class="event-card event-card-link" href="event-detail.html">
+              <div
+                class="event-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBJ4ckPY8M9hb96KG-TmKWtQ1zmVwP0FcSBcoFqzGZMs-PN1V5gDbz1-Sd7-GbBLL6IXMwo4wQ4qVARxIh7jVx-6V5rpj-1T7h1oQbYWXSL_GVTJ9LVk1KfP_xflhIc29t13O4rSIxt4L_gGCuYl6n-z8yXLEEqqkt1MOsmGXXCByoHrwH3sc7VyVOIuc_keybIrw7fLCfx2JuHMADslzI-35JfjDMgjn6uvARoEc94_8_l1cdDOtBJm3rBwWtMTs4uxfTGlME5exSI');
+                "
+              ></div>
+              <p class="event-title mt-2 mb-1">SpaceSpeakers Live Concert</p>
+              <p class="event-meta">17/11/2024 - TPHCM</p>
+              <p class="event-price">Từ 1.200.000đ</p>
+            </a>
+            <a class="event-card event-card-link" href="event-detail.html">
+              <div
+                class="event-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCEtmDHLqX8oiQ0jHG9NKYGNoyEeltrzSZweCCJU29UovAXyc4lOjaYGJPHwq6KyO7HR9-oMKYtHRJdsmFs7t7REDEhwnQzvmhDdqXKVN3ftynEEfgBieNZOPM3htCU7udCYwuM4WhudH8-QlKF1eEhUJ-KgJlUGffEtry4wi_ZG_Dm0vCZJh2loCK8bDGgtgwEGpOcK5bWJkYoP5TJn3Yhjmsg6q1kZ4kkyjxoows_vrvhZ0EJD_HW-CcHZq0BtOys-nXWpgfWovOS');
+                "
+              ></div>
+              <p class="event-title mt-2 mb-1">Amazing Summer - Water Park</p>
+              <p class="event-meta">Hàng ngày - Đầm Sen</p>
+              <p class="event-price">Từ 200.000đ</p>
+            </a>
+            <a class="event-card event-card-link" href="event-detail.html">
+              <div
+                class="event-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDKP7AcgUSFodz8K9QsXf4mU0kRU_321Jp-DpIIFZXR73S4lDxSxbMWzGDKOD3PDZ4cAOYUA-CbilUj3jDNwIM3YrYEOMPho2kRyD6DfjItRUwQARrGtODU_VF98-OdPDW1h-_zBckJ_pXU4cdDqvtQdGOqy5tdKkTN2wboCu2DKUvU4bMjg9pn_FECO7dHpy4f0fiTfrfWQHTxHkUgMjojK-tuWp1IohcQX-teDJMY7Xykk0D4JXXNgTJZnu1XVKnq7-kTv1ISl0LC');
+                "
+              ></div>
+              <p class="event-title mt-2 mb-1">Triển lãm 'Mộng Mị'</p>
+              <p class="event-meta">25/08/2024 - Hà Nội</p>
+              <p class="event-price text-info">Vào cửa tự do</p>
+            </a>
+            <a class="event-card event-card-link" href="event-detail.html">
+              <div
+                class="event-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBUT514ZpFjs6kZc1r_4cZFZdn7zMTrzEROElce_Nw6tz5STxs-8eZlhZTfrDx84AqmFBmZTzvd5n4N7Zp-n-HEbU9mxhuoPVvtJ9NYv7uMqZphJgPEYMTiYaXt6GwR7PRlnVmyJlnPAXuQ9VpCiHpQZh7eznNuuJyKHzR0KciXMZpm11epj526yu8sQGHdSAt7B8c3MtzqcfONCYNFDcgGCxhNFE2y97IzUgVpENrQZULfVnEwbXmt6OwRJPiNDODJqr6pRCoqQDQk');
+                "
+              ></div>
+              <p class="event-title mt-2 mb-1">Sài Gòn Tếu - Standup Comedy</p>
+              <p class="event-meta">Thứ 7 hàng tuần - TPHCM</p>
+              <p class="event-price">Từ 250.000đ</p>
+            </a>
+            <a class="event-card event-card-link" href="event-detail.html">
+              <div
+                class="event-thumb"
+                style="
+                  background-image: url('https://images.unsplash.com/photo-1464375117522-1311d6a5b81f?auto=format&fit=crop&w=1000&q=80');
+                "
+              ></div>
+              <p class="event-title mt-2 mb-1">Lễ hội pháo hoa Đà Nẵng</p>
+              <p class="event-meta">30/09/2024 - Đà Nẵng</p>
+              <p class="event-price">Từ 350.000đ</p>
+            </a>
+          </div>
+        </section>
+
+        <!-- Music -->
+        <section class="mt-5">
+          <h2 class="section-title">Âm nhạc</h2>
+          <div class="music-track drag-scroll">
+            <a class="event-card event-card-link" href="event-detail.html">
+              <div
+                class="event-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBFytFMAohsZCGq6fy_weczrIegYe881tAsDlWWXoI4wgw7zdyA9kQkpssvrOSUiQYhwwzrTwIWshCAQCRRFMNwFOCB3h3Q6rmowNstuMmoYQyUlqBIoNun-XvEvmTjQuKXVLp8WITAIwdxyWyXrlhxWYxHHaVfTTJHc-sdNia8P-2sET4XfIAPyHdUpwmcVohispnhWO1WCoWqTiBeMe428fGhC6O6vT3hGrbcqKkVyeGw9R7r1MaRMA2_TclpnTnVzVXslQ_i3QK9');
+                "
+              ></div>
+              <p class="event-title mt-2 mb-1">
+                Hà Anh Tuấn - Storii concert 03
+              </p>
+              <p class="event-meta">13/08/2024 - Singapore</p>
+              <p class="event-price">Từ 3.500.000đ</p>
+            </a>
+            <a class="event-card event-card-link" href="event-detail.html">
+              <div
+                class="event-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAver3DxF9xwOR4G_oT227lrSg9SgF_vjTARu6Ei5J4JDh9vyGRsUBn9ps3fFNGx0y69TxjNt9kHXMQB_l8UyN0Dt3Brz40cg42YMH-G7G3WB0Uuv65aY_JRwucD0FwOMrJMOGcFol8LpP5Dug2kPBvhGwXn6enbiRdRbI7APVrE5w_Fqif7vQgdeMg0_8slPNUv8tMYuE9XwhNylU5O-FP7pL1NsI5YE8BtUFMbkWxX4LfvrsL4wbFt9rr1Pqw4P9Bq9i3ne_zvEXm');
+                "
+              ></div>
+              <p class="event-title mt-2 mb-1">Born Pink - World Tour</p>
+              <p class="event-meta">29/07/2024 - Hà Nội</p>
+              <p class="event-price">Từ 1.200.000đ</p>
+            </a>
+            <a class="event-card event-card-link" href="event-detail.html">
+              <div
+                class="event-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC74Iv2BfJ-eo8mgzx3JHAwWosZj1ZeNBPmw5iklFN-FkNnKvOFehtLt4OfaehtfP9cmhdptSb4gcaK7fv2bAXjFkGd6rqAakCTs-jOx79XkXZuiGg2f5xVvPfHYcFtzgST0VwWF6jv1TaJhwzfG6l_ZU7Rih_5R5dP5Ou7yBl6zt6E1ti9gM3Y8gcAn1HLTIIh5CL06K733v3uyzYds6xIPXKGU8OZl-TphXM8DHNeI9j4fQBNFJD2jUcnMNzccfKCCqGKc2_cSfrE');
+                "
+              ></div>
+              <p class="event-title mt-2 mb-1">Cá Hồi Hoang - Gấp Gấp Gấp</p>
+              <p class="event-meta">24/09/2024 - TPHCM</p>
+              <p class="event-price">Từ 500.000đ</p>
+            </a>
+            <a class="event-card event-card-link" href="event-detail.html">
+              <div
+                class="event-thumb"
+                style="
+                  background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPcIJch23h5KHqKur6zYrhH64Pup0QZSBIxz_NlyZvBOaPMV4kbM-CMOjvR7kxb91P82hsvHRy3rS-O0l326aBI3vFa8uq7xzeO5DOuikTNmZDgeSuAXg-OX7dh3Gm-5rwRc8WQeAo78iVV-FyZDkQBJsvee_sNJfTGmIJrAdjd6BW70osZWhYtw0aSxZnFLw6QxOb2Vgt7P7TKnC4bmuwZyIYdYFN7Yy7zjohTpwqnK3TCY9OqCyZo5_aJaALlyUcQGwKouCuD2h0');
+                "
+              ></div>
+              <p class="event-title mt-2 mb-1">VNSO - Hoà nhạc Giao hưởng</p>
+              <p class="event-meta">19/08/2024 - Nhà hát Lớn</p>
+              <p class="event-price">Từ 700.000đ</p>
+            </a>
+            <a class="event-card event-card-link" href="event-detail.html">
+              <div
+                class="event-thumb"
+                style="
+                  background-image: url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1000&q=80');
+                "
+              ></div>
+              <p class="event-title mt-2 mb-1">Đêm nhạc Indie Skyline</p>
+              <p class="event-meta">02/10/2024 - Đà Nẵng</p>
+              <p class="event-price">Từ 450.000đ</p>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer border-top border-white-10">
+        <div class="container py-4">
+          <div class="row g-4">
+            <div class="col-12 col-md-4 d-flex flex-column gap-3">
+              <a class="brand-link text-white" href="index.html">
+                <img
+                  class="brand-logo"
+                  src="images/Black_and_White_Solid_Icon_Logo__2_-removebg-preview.png"
+                  alt="BuyTix logo"
+                />
+                <h2 class="brand-name mb-0">BuyTix</h2>
+              </a>
+              <p class="mb-0 text-white small">
+                © 2024 BuyTix. All rights reserved.
+              </p>
+            </div>
+            <div
+              class="col-12 col-md-4 d-flex flex-column gap-2 text-white small"
+            >
+              <p class="fw-semibold text-white mb-1">Liên hệ</p>
+              <p class="mb-0">Email: support@BuyTix.vn</p>
+              <p class="mb-0">
+                Địa chỉ: 123 Đường ABC, Phường XYZ, Quận 1, TPHCM
+              </p>
+            </div>
+            <div class="col-12 col-md-4 d-flex flex-column gap-2">
+              <p class="fw-semibold text-white mb-1">Theo dõi chúng tôi</p>
+              <div class="d-flex align-items-center gap-3">
+                <a
+                  class="social-link"
+                  href="https://www.facebook.com/"
+                  aria-label="Facebook"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+                <a
+                  class="social-link"
+                  href="https://www.instagram.com/"
+                  aria-label="Instagram"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+                <a
+                  class="social-link"
+                  href="https://x.com/"
+                  aria-label="Twitter/X"
+                  ><i class="fa-brands fa-x-twitter"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

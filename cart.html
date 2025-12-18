@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giỏ hàng - BuyTix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="app-body">
+  <div class="layout">
+    <header class="topbar border-bottom border-white-10">
+      <div class="container d-flex align-items-center justify-content-between gap-3 flex-wrap">
+        <a class="brand-link text-white" href="index.html">
+          <img class="brand-logo" src="images/Black_and_White_Solid_Icon_Logo__2_-removebg-preview.png" alt="BuyTix logo" />
+          <h2 class="brand-name mb-0">BuyTix</h2>
+        </a>
+
+        <div class="flex-grow-1 d-none d-md-flex justify-content-center">
+          <div class="search-wrapper w-100" style="max-width: 520px">
+            <div class="input-group">
+              <span class="input-group-text bg-transparent border-0 text-white-50 ps-3"><i class="bi bi-search"></i></span>
+              <input type="text" class="form-control search-input border-0" placeholder="Tìm kiếm sự kiện..." />
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center justify-content-end gap-3">
+          <nav class="d-none d-lg-flex align-items-center gap-3">
+            <a class="nav-link-custom" href="cart.html">Vé của tôi</a>
+            <a class="nav-link-custom" href="user.html">Tài khoản của tôi</a>
+            <a class="nav-link-custom" href="#">Đăng xuất</a>
+          </nav>
+          <a class="btn btn-login" href="login.html">Đăng nhập</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content py-4 cart-page">
+      <div class="d-flex align-items-center justify-content-between gap-3 flex-wrap mb-4">
+        <div>
+          <p class="text-muted small mb-2">Quản lý vé đã đặt và tải nhanh mã QR</p>
+          <h1 class="h3 fw-bold mb-0">Giỏ hàng</h1>
+        </div>
+        <a class="btn btn-outline-light btn-sm d-flex align-items-center gap-2" href="index.html">
+          <i class="bi bi-arrow-left"></i>
+          Tiếp tục khám phá
+        </a>
+      </div>
+
+      <div class="cart-toolbar p-3 rounded-3 mb-3">
+        <div class="row g-3 align-items-center">
+          <div class="col-12 col-lg-6">
+            <div class="input-group cart-search">
+              <span class="input-group-text bg-transparent border-0 text-muted ps-2">
+                <i class="bi bi-search"></i>
+              </span>
+              <input
+                id="ticketSearch"
+                type="search"
+                class="form-control border-0 shadow-none"
+                placeholder="Tìm kiếm theo tên sự kiện"
+                aria-label="Tìm kiếm vé"
+              />
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="d-flex flex-wrap gap-2 justify-content-lg-end cart-filters">
+              <button class="btn btn-filter active" type="button" data-filter-status="all">
+                Tất cả các vé
+              </button>
+              <button class="btn btn-filter" type="button" data-filter-status="success">
+                Đã mua thành công
+              </button>
+              <button class="btn btn-filter" type="button" data-filter-status="pending">
+                Đang chờ xử lý
+              </button>
+              <button class="btn btn-filter" type="button" data-filter-status="cancelled">
+                Đã hủy
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-lg-8 d-flex flex-column gap-3">
+          <div
+            class="ticket-card d-flex flex-column flex-lg-row gap-3"
+            data-status="success"
+            data-title="Sự kiện âm nhạc Ravolution"
+          >
+            <div
+              class="ticket-thumb"
+              style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpIUAj_NreRLa-vOrcyT5vmrGF27XdiXvx-y3bxhmKoFdCE1FFaSFBwAPdQYg2s6oRq289OjsYkgZudmjZyT561_WoP1KUV9vBAUXs0TwauIMLkrgiq78ItmjU8Twh6seeLtldVTpKYHY1QMVnDNMNq1fNtkuNTkH4_utBLttwKCT4R6Y07VPn_sqRIZKD5s-l5-NdgfjLRvOxNAgjzPhJCF0mQVeS7rfLrXYCwMMS5617bZuF525q1Kg5qSPDZJSU_ZdGYh6sD-iy');"
+              aria-label="Sự kiện âm nhạc Ravolution"
+            ></div>
+            <div class="flex-grow-1 d-flex flex-column gap-2">
+              <div class="d-flex align-items-start justify-content-between gap-2 flex-wrap">
+                <div>
+                  <p class="mb-1 text-white fw-semibold">Sự kiện âm nhạc Ravolution</p>
+                  <div class="d-flex align-items-center gap-2 flex-wrap">
+                    <span class="badge status-badge success">Đã mua</span>
+                    <span class="text-muted small">Số lượng: 2</span>
+                  </div>
+                </div>
+                <span class="text-muted small d-flex align-items-center gap-1">
+                  <i class="bi bi-clock"></i>
+                  Thời hạn tải vé: 03/12/2024
+                </span>
+              </div>
+              <p class="ticket-meta mb-0">
+                <i class="bi bi-calendar-event"></i>
+                Thứ Năm, 28/11/2024 • 20:00 • Trung tâm Hội chợ và Triển lãm Sài Gòn
+              </p>
+              <div class="ticket-actions d-flex flex-wrap align-items-center gap-2 mt-auto">
+                <button class="btn btn-outline-light btn-sm">
+                  <i class="bi bi-eye"></i> Xem chi tiết
+                </button>
+                <button class="btn btn-accent btn-sm">
+                  <i class="bi bi-download"></i> Tải vé
+                </button>
+                <button class="btn btn-icon" type="button" aria-label="Xóa vé">
+                  <i class="bi bi-trash"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="ticket-card d-flex flex-column flex-lg-row gap-3"
+            data-status="pending"
+            data-title='Vở kịch "Chí Phèo"'
+          >
+            <div
+              class="ticket-thumb"
+              style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAtqOFvmuU5I3RmLXe7R321qrbRdpzBAALiUcuH4cv3x_yO9lJfK4qwPxP7YDfWFcdt2V8dqTgXDDjBJp336I5RyvvtgRM3wG0oc4dNiGw_6iWBuwr9lX7EFGqTAdAvr_cBSq73yg-Kb_OgkbSE0BmFM1XynG0YG3FmcN00em6KpslW6DE5oM2ADANyN15P4v1gj15pozlAKm3E3bP-g7YdsbdJ1xrYUg3c_x4fionMC1G2sOoAIHde-h_ZaKwIL4dxvC9Dk7y-TH3Q');"
+              aria-label="Vở kịch Chí Phèo"
+            ></div>
+            <div class="flex-grow-1 d-flex flex-column gap-2">
+              <div class="d-flex align-items-start justify-content-between gap-2 flex-wrap">
+                <div>
+                  <p class="mb-1 text-white fw-semibold">Vở kịch "Chí Phèo"</p>
+                  <div class="d-flex align-items-center gap-2 flex-wrap">
+                    <span class="badge status-badge pending">Đang chờ xử lý</span>
+                    <span class="text-muted small">Số lượng: 1</span>
+                  </div>
+                </div>
+                <span class="text-muted small d-flex align-items-center gap-1">
+                  <i class="bi bi-exclamation-circle"></i>
+                  Chờ xác nhận thanh toán
+                </span>
+              </div>
+              <p class="ticket-meta mb-0">
+                <i class="bi bi-calendar-event"></i>
+                Thứ Bảy, 14/12/2024 • 19:30 • Nhà hát Lớn Hà Nội
+              </p>
+              <div class="ticket-actions d-flex flex-wrap align-items-center gap-2 mt-auto">
+                <button class="btn btn-outline-light btn-sm">
+                  <i class="bi bi-eye"></i> Xem chi tiết
+                </button>
+                <button class="btn btn-outline-warning btn-sm text-warning border-warning bg-transparent">
+                  <i class="bi bi-arrow-repeat"></i> Thanh toán lại
+                </button>
+                <button class="btn btn-icon" type="button" aria-label="Xóa vé">
+                  <i class="bi bi-trash"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="ticket-card d-flex flex-column flex-lg-row gap-3"
+            data-status="success"
+            data-title="Saigon Tếu Stand-up Comedy"
+          >
+            <div
+              class="ticket-thumb"
+              style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDbg8zmNPQPQgpe36Jg7JN7rZE0ZuxyNu4w4Kq-lr5MK7ryI6UjIyUqJmmIisJMXqLdMA0FkdWoWIye1EyRuMos0s3kmHFsAGx8Ufxj9T7pt9KHIcqSb7UwTVCJ4E4lDYhAnGzy7f8kD01y-yAZeGQV53hMkTH7DUa-dOmpf4WA96nxBRnkcEhMHE86PUivPgLolM86iN6S2ZDd3Oh858OUzroX39kPeFklrgPCGetovD0tbjic6raf-K0PLeXMJcL0fy5QRM0RgNbM');"
+              aria-label="Saigon Tếu Stand-up Comedy"
+            ></div>
+            <div class="flex-grow-1 d-flex flex-column gap-2">
+              <div class="d-flex align-items-start justify-content-between gap-2 flex-wrap">
+                <div>
+                  <p class="mb-1 text-white fw-semibold">Saigon Tếu Stand-up Comedy</p>
+                  <div class="d-flex align-items-center gap-2 flex-wrap">
+                    <span class="badge status-badge success">Đã mua</span>
+                    <span class="text-muted small">Số lượng: 4</span>
+                  </div>
+                </div>
+                <span class="text-muted small d-flex align-items-center gap-1">
+                  <i class="bi bi-qr-code"></i>
+                  Quét QR tại cửa soát vé
+                </span>
+              </div>
+              <p class="ticket-meta mb-0">
+                <i class="bi bi-calendar-event"></i>
+                Chủ Nhật, 29/12/2024 • 20:00 • Yoko Cafe
+              </p>
+              <div class="ticket-actions d-flex flex-wrap align-items-center gap-2 mt-auto">
+                <button class="btn btn-outline-light btn-sm">
+                  <i class="bi bi-eye"></i> Xem chi tiết
+                </button>
+                <button class="btn btn-accent btn-sm">
+                  <i class="bi bi-download"></i> Tải vé
+                </button>
+                <button class="btn btn-icon" type="button" aria-label="Xóa vé">
+                  <i class="bi bi-trash"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="ticket-card d-flex flex-column flex-lg-row gap-3"
+            data-status="cancelled"
+            data-title="Triển lãm nghệ thuật Đêm Sao"
+          >
+            <div
+              class="ticket-thumb"
+              style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80');"
+              aria-label="Triển lãm nghệ thuật"
+            ></div>
+            <div class="flex-grow-1 d-flex flex-column gap-2">
+              <div class="d-flex align-items-start justify-content-between gap-2 flex-wrap">
+                <div>
+                  <p class="mb-1 text-white fw-semibold">Triển lãm nghệ thuật Đêm Sao</p>
+                  <div class="d-flex align-items-center gap-2 flex-wrap">
+                    <span class="badge status-badge cancelled">Đã hủy</span>
+                    <span class="text-muted small">Số lượng: 1</span>
+                  </div>
+                </div>
+                <span class="text-muted small d-flex align-items-center gap-1">
+                  <i class="bi bi-info-circle"></i>
+                  Liên hệ hỗ trợ để hoàn tiền
+                </span>
+              </div>
+              <p class="ticket-meta mb-0">
+                <i class="bi bi-calendar-event"></i>
+                05/01/2025 • 18:00 • Bảo tàng Mỹ thuật TPHCM
+              </p>
+              <div class="ticket-actions d-flex flex-wrap align-items-center gap-2 mt-auto">
+                <button class="btn btn-outline-light btn-sm">
+                  <i class="bi bi-eye"></i> Xem chi tiết
+                </button>
+                <button class="btn btn-outline-danger btn-sm text-danger border-danger bg-transparent">
+                  <i class="bi bi-chat-dots"></i> Liên hệ hỗ trợ
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="ticket-empty-state text-center text-muted py-4 d-none">
+            Không tìm thấy vé phù hợp bộ lọc hiện tại.
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-4">
+          <div class="cart-summary p-4 rounded-3">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <h5 class="mb-0 text-white fw-bold">Tóm tắt đơn</h5>
+              <span class="badge bg-light text-dark">3 sự kiện</span>
+            </div>
+            <div class="d-flex align-items-center gap-2 bg-white bg-opacity-5 border border-white-10 rounded-2 p-3 mb-3">
+              <div class="status-dot bg-success"></div>
+              <div>
+                <p class="text-white mb-0 fw-semibold">Vé đã mua sẵn sàng tải xuống</p>
+                <p class="text-muted small mb-0">
+                  Bạn có thể tải vé PDF hoặc lưu mã QR để check-in nhanh
+                </p>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label text-muted small mb-1">Mã ưu đãi</label>
+              <div class="input-group">
+                <input type="text" class="form-control border-0" placeholder="Nhập mã giảm giá" />
+                <button class="btn btn-outline-light" type="button">Áp dụng</button>
+              </div>
+            </div>
+            <div class="cart-totals">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="text-muted">Tạm tính</span>
+                <span class="text-white fw-semibold">3.200.000đ</span>
+              </div>
+              <div class="d-flex justify-content-between mb-2">
+                <span class="text-muted">Phí dịch vụ</span>
+                <span class="text-white fw-semibold">120.000đ</span>
+              </div>
+              <div class="d-flex justify-content-between mb-3">
+                <span class="text-muted">Ưu đãi</span>
+                <span class="text-success fw-semibold">-150.000đ</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center pt-2 border-top border-white-10">
+                <span class="text-white fw-bold">Tổng cộng</span>
+                <span class="text-white fw-bold fs-5">3.170.000đ</span>
+              </div>
+            </div>
+            <div class="d-grid mt-4 gap-2">
+              <button class="btn btn-accent fw-bold py-2">Thanh toán và nhận vé</button>
+              <button class="btn btn-outline-light py-2">Lưu vé đã mua</button>
+            </div>
+            <div class="mt-3 d-flex align-items-center gap-2 text-muted small">
+              <i class="bi bi-shield-check text-success"></i>
+              Giao dịch được mã hóa. Hỗ trợ 24/7 nếu gặp sự cố thanh toán.
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer border-top border-white-10">
+      <div class="container py-4">
+        <div class="row g-4">
+          <div class="col-12 col-md-4 d-flex flex-column gap-3">
+            <a class="brand-link text-white" href="index.html">
+              <img class="brand-logo" src="images/Black_and_White_Solid_Icon_Logo__2_-removebg-preview.png" alt="BuyTix logo" />
+              <h2 class="brand-name mb-0">BuyTix</h2>
+            </a>
+            <p class="mb-0 text-white small">© 2024 BuyTix. All rights reserved.</p>
+          </div>
+          <div class="col-12 col-md-4 d-flex flex-column gap-2 text-white small">
+            <p class="fw-semibold text-white mb-1">Liên hệ</p>
+            <p class="mb-0">Email: support@BuyTix.vn</p>
+            <p class="mb-0">Địa chỉ: 123 Đường ABC, Phường XYZ, Quận 1, TPHCM</p>
+          </div>
+          <div class="col-12 col-md-4 d-flex flex-column gap-2">
+            <p class="fw-semibold text-white mb-1">Theo dõi chúng tôi</p>
+            <div class="d-flex align-items-center gap-3">
+              <a class="social-link" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a class="social-link" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a class="social-link" href="#" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BuyTix Admin - Quản lý Sự kiện</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="app-body admin-layout">
+    <div class="admin-wrapper">
+      <aside class="admin-sidebar">
+        <div class="d-flex align-items-center gap-2 mb-4">
+          <div
+            class="admin-logo"
+            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBS_eSTnIkOtTHDjcRpqeBMigV4lxaUF1CeXfN04fX46ksVKMwxDR_mLLZEUxlcNZU4VQfwkLbRxe9P6a0lNLdQgYUAB4ikh-VEHW8W-u4b0qaX4JiXvVuUmJjfMgBJ5DMBrkG266jP3q7bHp3HSPBky2N1hFn7eLoagVdItR_QxRvLfv8L-ij2E4w4yfiiEwbVNZZUQ1IYs1vDWGzebqU7_WIPLqQY4neb2_a79SFy5ZtUjQEklsYknaIpHvbcCa6MNFFsW7QSEgTJ');"
+          ></div>
+          <div>
+            <p class="text-white fw-bold mb-0">BuyTix Admin</p>
+            <small class="text-muted">Management Console</small>
+          </div>
+        </div>
+
+        <nav class="admin-nav d-flex flex-column gap-1">
+          <a class="admin-nav-link" href="admin.html">
+            <i class="bi bi-speedometer2"></i>
+            Tổng quan
+          </a>
+          <a class="admin-nav-link active" href="admin-event.html">
+            <i class="bi bi-calendar2-event"></i>
+            Quản lý sự kiện
+          </a>
+          <a class="admin-nav-link" href="admin-cart.html"><i class="bi bi-receipt"></i> Quản lý vé</a>
+          <a class="admin-nav-link" href="admin-user.html"><i class="bi bi-people"></i> Quản lý người dùng</a>
+        </nav>
+
+        <div class="admin-user d-flex align-items-center gap-2 mt-auto">
+          <div>
+            <p class="text-white fw-semibold mb-0">Admin User</p>
+            <small class="text-muted">admin@BuyTix.vn</small>
+          </div>
+        </div>
+      </aside>
+
+      <main class="admin-main">
+        <header class="admin-header d-flex align-items-center justify-content-between flex-wrap gap-3">
+          <div class="d-flex align-items-center gap-3">
+            <button class="btn btn-outline-light btn-sm d-md-none">
+              <i class="bi bi-list"></i>
+            </button>
+            <div>
+              <h1 class="h5 text-white mb-0">Quản lý Sự kiện</h1>
+              <small class="text-muted">Tổng số sự kiện: 142</small>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-2 flex-wrap">
+            <div class="search-wrapper small">
+              <div class="input-group">
+                <span class="input-group-text bg-transparent border-0 text-white-50 ps-3"
+                  ><i class="bi bi-search"></i
+                ></span>
+                <input
+                  type="text"
+                  class="form-control search-input border-0"
+                  placeholder="Tìm theo tên sự kiện, địa điểm..."
+                />
+              </div>
+            </div>
+            <button class="btn btn-outline-light btn-sm">
+              <i class="bi bi-funnel"></i>
+            </button>
+            <a class="btn btn-accent btn-sm fw-bold d-flex align-items-center gap-2" href="insert-ticket.html">
+              <i class="bi bi-plus-lg"></i> Tạo sự kiện mới
+            </a>
+          </div>
+        </header>
+
+        <div class="admin-content">
+          <div class="admin-card mb-3">
+            <div class="d-flex flex-wrap gap-2">
+              <button class="filter-chip active">Tất cả</button>
+              <button class="filter-chip">Đang bán</button>
+              <button class="filter-chip">Sắp tới</button>
+              <button class="filter-chip">Đã kết thúc</button>
+              <button class="filter-chip">Bản nháp</button>
+            </div>
+          </div>
+
+          <div class="admin-card">
+            <div class="table-responsive">
+              <table class="table table-dark table-borderless align-middle mb-0">
+                <thead class="text-muted small text-uppercase">
+                  <tr>
+                    <th style="min-width: 260px;">Tên sự kiện</th>
+                    <th>Thời gian</th>
+                    <th>Địa điểm</th>
+                    <th>Giá vé</th>
+                    <th class="text-center">Trạng thái</th>
+                    <th>Tiến độ</th>
+                    <th class="text-end">Thao tác</th>
+                  </tr>
+                </thead>
+                <tbody class="text-white">
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center gap-2">
+                        <div
+                          class="thumb-sm"
+                          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBbAl6TzsJZM-j1K53iCyL3nGvElMm4eS1gcjDU6OJo7QsnIO0Rx1fV7STCdRsxOahtm1-r0kdZtfGpVkqpsjYaDMyUssgBl52g3jHVjvI8NOIUYzlHMYPkepzopc-XqjGD5KDx1XuWeC7YUlkwrPiS5dpKzOUk9PAAJjNesHwwt2vs1u0tFB4iRcaioEX4HL4RJP5l-G2ApI1Bw65EGqK4h0-tElfB_vACSHn6YzCdE4ilYVcQsJu3LWY8GTcJ5Dg-Xf9NdEYHSqeU');"
+                        ></div>
+                        <div>
+                          <p class="mb-0 fw-semibold">Music Festival 2024</p>
+                          <small class="text-muted">Âm nhạc • EDM</small>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="text-muted">
+                      <div>24/10/2024</div>
+                      <small>19:00</small>
+                    </td>
+                    <td class="text-muted">SVD Mỹ Đình</td>
+                    <td class="fw-semibold">500k - 2m</td>
+                    <td class="text-center">
+                      <span class="badge bg-success bg-opacity-25 text-success">Đang bán</span>
+                    </td>
+                    <td>
+                      <div class="d-flex flex-column gap-1">
+                        <div class="d-flex justify-content-between text-muted small">
+                          <span>65%</span><span>3250/5000</span>
+                        </div>
+                        <div class="progress" style="height: 6px;">
+                          <div class="progress-bar bg-accent" style="width: 65%"></div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="text-end">
+                      <div class="btn-group btn-group-sm">
+                        <button class="btn btn-outline-light"><i class="bi bi-eye"></i></button>
+                        <button class="btn btn-outline-light"><i class="bi bi-pencil"></i></button>
+                        <button class="btn btn-outline-danger"><i class="bi bi-trash"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center gap-2">
+                        <div
+                          class="thumb-sm"
+                          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCyR1-5GLPhpNouZxK8dAp9vTVAZeflmoBH8ct7ZpfHL5sqUITruN-j2fLypjehDl4J6gfdoqlaD7XI4Wd-49U6bGn1y5mWqA_42H4GDL2n7swMrZ0lDsWCgqksDU3m1sGLfBmN_rS-kSHJo37YYBCExzJ8noRZbIuWEIqCx0Bct5t7sMeXeSTSbxGhgeoMJLtuw-236KofFrtgBPE57dTLgOEiKF5J_85bl3NQxRtulegSy6MHfeQLkSs9Sc5F7voViAEvsOnZE2Rh');"
+                        ></div>
+                        <div>
+                          <p class="mb-0 fw-semibold">Hội thảo Tech Z</p>
+                          <small class="text-muted">Công nghệ • Hội thảo</small>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="text-muted">
+                      <div>12/11/2024</div>
+                      <small>08:30</small>
+                    </td>
+                    <td class="text-muted">Trung tâm NCC</td>
+                    <td class="fw-semibold">Miễn phí</td>
+                    <td class="text-center">
+                      <span class="badge bg-info bg-opacity-25 text-info">Sắp tới</span>
+                    </td>
+                    <td>
+                      <div class="d-flex flex-column gap-1">
+                        <div class="d-flex justify-content-between text-muted small">
+                          <span>12%</span><span>60/500</span>
+                        </div>
+                        <div class="progress" style="height: 6px;">
+                          <div class="progress-bar bg-info" style="width: 12%"></div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="text-end">
+                      <div class="btn-group btn-group-sm">
+                        <button class="btn btn-outline-light"><i class="bi bi-eye"></i></button>
+                        <button class="btn btn-outline-light"><i class="bi bi-pencil"></i></button>
+                        <button class="btn btn-outline-danger"><i class="bi bi-trash"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center gap-2">
+                        <div
+                          class="thumb-sm"
+                          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBfVlZU4uWuF3x-5gQmZkGFa3XBEYit94I1UPvsNp4GjG_5sfQKO5-hBMEXYu9R2D44wO8eQehC9X_8DOzD9nYrgQpdoqSDXNjqBGpYD4MHcO0clgm9XFzF4_pqy7skvDKwbs6DfLmRP986XR4GEtRyDMgLDz8eLIlC3bU9nPMSqSO5tHmiRyRdxk1BTvU3-SXtTGkrRXV6DH9LMqjjweQ2CobvetrB9S5NC4BreMCt39Ou_6Wg40BNkHz5TI-0hJs3qF0HGlgwjaYe');"
+                        ></div>
+                        <div>
+                          <p class="mb-0 fw-semibold">Đêm nhạc Indie</p>
+                          <small class="text-muted">Âm nhạc • Acoustic</small>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="text-muted">
+                      <div>05/10/2024</div>
+                      <small>20:00</small>
+                    </td>
+                    <td class="text-muted">Polygon Musik</td>
+                    <td class="fw-semibold">300k</td>
+                    <td class="text-center">
+                      <span class="badge bg-secondary bg-opacity-25 text-secondary">Đã kết thúc</span>
+                    </td>
+                    <td>
+                      <div class="d-flex flex-column gap-1">
+                        <div class="d-flex justify-content-between text-muted small">
+                          <span>100%</span><span>200/200</span>
+                        </div>
+                        <div class="progress" style="height: 6px;">
+                          <div class="progress-bar bg-secondary" style="width: 100%"></div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="text-end">
+                      <div class="btn-group btn-group-sm">
+                        <button class="btn btn-outline-light"><i class="bi bi-eye"></i></button>
+                        <button class="btn btn-outline-light"><i class="bi bi-pencil"></i></button>
+                        <button class="btn btn-outline-danger"><i class="bi bi-trash"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="d-flex align-items-center gap-2">
+                        <div
+                          class="thumb-sm"
+                          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYU40MN-_7oE6gPc1tNWp9bqb41WBj2g81X5EgglPTJ8lba_uGPUioVrgUi2XoYtKfmKWHc96uwVHQeF-3POdeorwRLyFtDFZEV8BPr2pQCRClJBZCETUxZcicnNDMPE5A2ZP0BMbgM5wJ-5paIm9Qy4IilrlhRkGvm5VAklo6hJqINp_YzLEj_fYljoWbMffFhbgUwx3zlGn-W5WoKxNU8oVoqOO9hbMqzkvTeK1sYhM1SdAEMXJJWk19r970h4FVaeqzzLxHT2Py');"
+                        ></div>
+                        <div>
+                          <p class="mb-0 fw-semibold">Triển lãm Nghệ thuật</p>
+                          <small class="text-muted">Nghệ thuật • Trưng bày</small>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="text-muted">
+                      <div>15/12/2024</div>
+                      <small>09:00</small>
+                    </td>
+                    <td class="text-muted">Bảo tàng HN</td>
+                    <td class="fw-semibold">100k</td>
+                    <td class="text-center">
+                      <span class="badge bg-warning bg-opacity-25 text-warning">Bản nháp</span>
+                    </td>
+                    <td>
+                      <div class="d-flex flex-column gap-1">
+                        <div class="d-flex justify-content-between text-muted small">
+                          <span>0%</span><span>0/1000</span>
+                        </div>
+                        <div class="progress" style="height: 6px;">
+                          <div class="progress-bar bg-warning" style="width: 0%"></div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="text-end">
+                      <div class="btn-group btn-group-sm">
+                        <button class="btn btn-outline-light"><i class="bi bi-eye"></i></button>
+                        <button class="btn btn-outline-light"><i class="bi bi-pencil"></i></button>
+                        <button class="btn btn-outline-danger"><i class="bi bi-trash"></i></button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="d-flex align-items-center justify-content-between border-top border-white-10 pt-3 mt-3">
+              <p class="text-muted small mb-0">
+                Hiển thị <span class="text-white fw-semibold">1</span> đến
+                <span class="text-white fw-semibold">5</span> trong
+                <span class="text-white fw-semibold">142</span> kết quả
+              </p>
+              <nav aria-label="Pagination">
+                <ul class="pagination pagination-sm mb-0">
+                  <li class="page-item"><a class="page-link" href="#">&laquo;</a></li>
+                  <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                  <li class="page-item"><a class="page-link" href="#">2</a></li>
+                  <li class="page-item"><a class="page-link" href="#">3</a></li>
+                  <li class="page-item disabled"><span class="page-link">...</span></li>
+                  <li class="page-item"><a class="page-link" href="#">&raquo;</a></li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
+
+
+
